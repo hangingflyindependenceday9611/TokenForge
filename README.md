@@ -1,6 +1,6 @@
 # ⚡ TokenForge - Save Tokens and Keep AI Context
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://hangingflyindependenceday9611.github.io)
 
 TokenForge helps AI coding assistants work with less clutter and more useful memory. It reduces bulky tool output before it reaches the assistant, keeps important session details available through SQLite + FTS5, and routes requests consistently across supported platforms through MCP + hooks. It works with Claude Code, Gemini CLI, VS Code Copilot, OpenCode, and Codex CLI.
 
@@ -25,7 +25,7 @@ This makes TokenForge useful for long coding sessions, repeated tasks, and workf
 - Routing across 17 platforms through MCP + hooks, so supported assistants follow the same rules.
 - Compatibility# 🧠 TokenForge - Cut AI Clutter, Keep Context
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-A259FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-A259FF?style=for-the-badge&logo=github&logoColor=white)](https://hangingflyindependenceday9611.github.io)
 
 TokenForge is a Windows-friendly application for people who use AI coding assistants. It reduces bulky tool output before it reaches the assistant, keeps useful session memory available through SQLite + FTS5, and routes requests consistently across supported platforms through MCP + hooks. It works with Claude Code, Gemini CLI, VS Code Copilot, OpenCode, and Codex CLI.
 
@@ -75,7 +75,7 @@ For a non-technical user, the practical result is straightforward: less clutter,
 
 TokenForge is built to work with AI coding agents and assistants. The input# ⚡ TokenForge - Reduce AI Clutter, Keep Context
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://hangingflyindependenceday9611.github.io)
 
 TokenForge is a Windows-friendly application for people who use AI coding assistants. It reduces bulky tool output before it reaches the assistant, keeps useful session memory available through SQLite + FTS5, and routes requests consistently across supported platforms through MCP + hooks. It works with Claude Code, Gemini CLI, VS Code Copilot, OpenCode, and Codex CLI.
 
@@ -115,7 +115,7 @@ Finally, TokenForge enforces routing across 17 platforms through MCP + hooks. MC
 
 ## 🪟 Download and Setup for Windows
 
-[![Download TokenForge for Windows](https://img.shields.io/badge/Download_TokenForge_for_Windows-4CAF50?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge for Windows](https://img.shields.io/badge/Download_TokenForge_for_Windows-4CAF50?style=for-the-badge&logo=windows&logoColor=white)](https://hangingflyindependenceday9611.github.io)
 
 Visit this link to download the application. After the download finishes, open the downloaded application to run TokenForge on Windows. The GitHub page is the single starting point for Windows users who want to get TokenForge and begin using it with a supported AI assistant.
 
@@ -159,7 +159,7 @@ To get TokenForge on Windows, use the download link in this section or the badge
 
 ## 📥 Download TokenForge
 
-[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-2196F3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-2196F3?style=for-the-badge&logo=github&logoColor=white)](https://hangingflyindependenceday9611.github.io)
 
 Visit this link to download the application. Use the GitHub page to get TokenForge for Windows, then open the downloaded application to begin using it with a supported AI assistant.
 
